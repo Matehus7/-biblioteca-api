@@ -1,0 +1,27 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# Spring Boot
+*.log
+logs/
+
+# Ambiente
+application-local.properties
+application-prod.properties
+.env
+
+# OS
+.DS_Store
+Thumbs.db
